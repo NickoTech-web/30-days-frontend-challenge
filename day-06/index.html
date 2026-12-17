@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="/sumbit" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required placeholder="John Doe">
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="nicko@gmail.com">
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <br><br>
+            <label for="DOB">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <br><br>
+            <label for="Course">Course:</label>
+            <select name="course" id="course">
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+            <br><br>
+            <label>Interests:</label>
+            <input type="checkbox" id="coding" name="Interests" value="coding">
+            <label for="Interests" id="coding">Coding</label>
+            <input type="checkbox" id="Design" name="Interests" value="design">
+            <label for="Interests" id="design">Design</label><input type="checkbox" id="Reading" name="Interests" value="reading">
+            <label for="Interests" id="reading">Reading</label>
+            <br><br>
+            <label for="message">Messages </label>
+            <textarea name="message" id="message" rows="5" cols="30" placeholder="...Enter your message"></textarea>
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+
+        </fieldset>
+    </form>
+</body>
+</html>
